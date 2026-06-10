@@ -1,1 +1,1 @@
-## Deep learning project for detecting and classifying wildlife in low-light and nighttime conditions using computer vision techniques.
+## Low-Light Wildlife Detection is a deep learning-based computer vision project designed to detect and classify animals in low-light and nighttime environments using neural network models and image processing techniques.
