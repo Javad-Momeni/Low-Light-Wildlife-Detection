@@ -1,0 +1,12 @@
+archive/
+*.zip
+*.pth
+*.h5
+*.pkl
+*.npz
+*.csv
+*.mp4
+*.avi
+*.mov
+__pycache__/
+.ipynb_checkpoints/
